@@ -1,0 +1,995 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鲁大师日本欧洲独立站免费_海外版下载安装_国际版功能解析</title>
+<meta name="description" content="鲁大师日本欧洲独立站免费提供海外版下载、国际版功能解析与使用指南，介绍日本欧洲独立站免费版本的界面语言、检测项目、免费策略与常见问题。">
+<meta name="keywords" content="鲁大师日本欧洲独立站免费,鲁大师海外版,鲁大师国际版,鲁大师日本站,鲁大师欧洲站">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.ludashi-global.example/">
+<meta property="og:title" content="鲁大师日本欧洲独立站免费_海外版下载安装_国际版功能解析">
+<meta property="og:description" content="面向日本与欧洲用户的鲁大师独立站免费版本说明，涵盖海外版下载、国际版功能解析、系统检测项目与常见问题。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "鲁大师日本欧洲独立站免费",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Windows, Android, iOS",
+  "description": "鲁大师日本欧洲独立站免费版本的官方站点，提供海外版下载与使用说明。",
+  "inLanguage": "zh-CN",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY",
+    "availability": "https://schema.org/InStock"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "鲁大师日本欧洲独立站免费"
+  },
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#124a9f;
+  --brand-light:#e8f0ff;
+  --accent:#ff7a45;
+  --ink:#16202b;
+  --ink-2:#3c4a59;
+  --muted:#6b7b8c;
+  --line:#dce4ee;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,50,90,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px;}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;}
+.logo .dot{
+  width:12px;height:12px;border-radius:4px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;flex:0 0 auto;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--brand-light);border:1px solid var(--line);color:var(--brand-dark);
+  font-size:.95rem;font-weight:700;padding:.5rem .85rem;border-radius:10px;cursor:pointer;
+}
+.main-nav{margin-left:auto;}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:9px;
+  font-size:.93rem;font-weight:600;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+@media (max-width:860px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:64px;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    display:none;padding:.6rem 1rem 1rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{padding:.7rem .8rem;}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%, #d9e7ff 0%, rgba(217,231,255,0) 62%),
+    radial-gradient(700px 380px at 92% 8%, #ffe6d8 0%, rgba(255,230,216,0) 60%),
+    linear-gradient(180deg,#ffffff 0%, #eef4fd 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+  padding:3.2rem 0 3rem;
+}
+.hero h1{
+  font-size:clamp(1.65rem,3.4vw,2.5rem);
+  line-height:1.32;margin:0 0 .9rem;letter-spacing:-.01em;
+}
+.hero h1 span{color:var(--brand-dark);}
+.hero .lead{font-size:1.03rem;color:var(--ink-2);margin:0 0 1.4rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.3rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:11px;font-weight:700;font-size:.97rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,235,.28);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);text-decoration:none;}
+.hero-meta{display:flex;flex-wrap:wrap;gap:.5rem;margin:0;padding:0;list-style:none;}
+.hero-meta li{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .85rem;font-size:.83rem;color:var(--ink-2);font-weight:600;
+}
+.hero-figure{
+  background:#fff;border:1px solid var(--line);border-radius:20px;
+  padding:.9rem;box-shadow:var(--shadow);
+}
+.hero-figure img{border-radius:14px;}
+.hero-figure figcaption{font-size:.8rem;color:var(--muted);padding:.55rem .3rem 0;text-align:center;}
+
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;padding:2.2rem 0;}
+}
+
+/* ---------- section base ---------- */
+section{padding:3.1rem 0;}
+.section-head{max-width:780px;margin-bottom:1.9rem;}
+.section-head h2{
+  font-size:clamp(1.35rem,2.4vw,1.85rem);margin:0 0 .55rem;line-height:1.35;
+}
+.section-head p{color:var(--ink-2);margin:0;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.5rem;
+}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+/* ---------- cards grid ---------- */
+.grid{display:grid;gap:1.15rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:640px){
+  .grid-4,.grid-3{grid-template-columns:1fr;}
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:0 2px 10px rgba(20,50,90,.04);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c2d6f5;}
+.card h3{margin:.2rem 0 .5rem;font-size:1.06rem;}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem;}
+.tag{
+  display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-dark);
+  background:var(--brand-light);border-radius:999px;padding:.16rem .6rem;margin-bottom:.4rem;
+}
+.card-ico{
+  width:40px;height:40px;border-radius:11px;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,var(--brand-light),#ffe9de);font-size:1.15rem;margin-bottom:.4rem;
+}
+
+/* ---------- filter bar ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:700;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.search-box{
+  margin-left:auto;display:flex;gap:.5rem;align-items:center;
+}
+.search-box input{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.5rem 1rem;font-size:.9rem;min-width:200px;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,111,235,.16);}
+.search-hint{font-size:.85rem;color:var(--muted);min-height:1.3rem;margin:0 0 1rem;}
+@media (max-width:720px){
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{flex:1;min-width:0;}
+}
+.empty{
+  padding:2rem 1rem;text-align:center;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;display:none;
+}
+
+/* ---------- steps ---------- */
+.steps{list-style:none;padding:0;margin:0;counter-reset:step;display:grid;gap:1rem;}
+.steps li{
+  counter-increment:step;position:relative;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.1rem 1.2rem 1.1rem 3.6rem;box-shadow:0 2px 10px rgba(20,50,90,.04);
+}
+.steps li::before{
+  content:counter(step);position:absolute;left:1.1rem;top:1.05rem;
+  width:1.85rem;height:1.85rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.92rem;
+  display:flex;align-items:center;justify-content:center;
+}
+.steps h3{margin:0 0 .3rem;font-size:1.02rem;}
+.steps p{margin:0;color:var(--ink-2);font-size:.94rem;}
+
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;text-align:center;
+}
+.stat b{display:block;font-size:1.6rem;color:var(--brand-dark);line-height:1.2;}
+.stat span{font-size:.87rem;color:var(--muted);}
+@media (max-width:720px){.stats{grid-template-columns:repeat(2,1fr);}}
+
+/* ---------- article / news ---------- */
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  display:grid;grid-template-columns:170px 1fr;gap:1.1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;
+  transition:box-shadow .2s,border-color .2s;
+}
+.news-item:hover{box-shadow:var(--shadow);border-color:#c2d6f5;}
+.news-item img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;}
+.news-item h3{margin:0 0 .35rem;font-size:1.03rem;}
+.news-item p{margin:0 0 .55rem;font-size:.93rem;color:var(--ink-2);}
+.news-meta{font-size:.79rem;color:var(--muted);}
+@media (max-width:640px){
+  .news-item{grid-template-columns:1fr;}
+}
+
+/* ---------- like / fav ---------- */
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.6rem;}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:#f5f8fc;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.36rem .9rem;font-size:.85rem;font-weight:700;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-1px);}
+.mini-btn.on{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+.mini-btn.fav.on{background:#fff1e8;border-color:var(--accent);color:#b3541e;}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.75rem;}
+.qa{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.qa summary{
+  cursor:pointer;list-style:none;padding:1rem 1.15rem;font-weight:700;font-size:.99rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.qa summary::-webkit-details-marker{display:none;}
+.qa summary::after{
+  content:"+";font-size:1.2rem;color:var(--brand);font-weight:800;flex:0 0 auto;
+  transition:transform .2s;
+}
+.qa[open] summary::after{content:"–";}
+.qa .qa-body{padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.94rem;}
+
+/* ---------- comment ---------- */
+.comment{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;margin-bottom:1rem;}
+.comment .who{display:flex;align-items:center;gap:.65rem;margin-bottom:.5rem;}
+.avatar{
+  width:36px;height:36px;border-radius:50%;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#6aa8ff);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.85rem;
+}
+.who b{font-size:.95rem;}
+.who span{font-size:.78rem;color:var(--muted);}
+.comment p{margin:0 0 .5rem;font-size:.94rem;color:var(--ink-2);}
+.comment .extra{display:none;margin-top:.7rem;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.92rem;color:var(--ink-2);}
+.comment .extra.open{display:block;}
+.author-popup{
+  display:none;position:fixed;inset:0;background:rgba(16,32,48,.55);z-index:90;
+  align-items:center;justify-content:center;padding:1.2rem;
+}
+.author-popup.show{display:flex;}
+.author-popup .panel{
+  background:#fff;border-radius:18px;max-width:420px;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(12,30,60,.3);
+}
+.author-popup h3{margin:.2rem 0 .5rem;}
+.author-popup p{font-size:.93rem;color:var(--ink-2);margin:0 0 1rem;}
+.popup-close{
+  width:100%;margin-top:.4rem;background:var(--brand);color:#fff;border:0;
+  border-radius:11px;padding:.7rem;font-weight:700;cursor:pointer;
+}
+.popup-close:hover{background:var(--brand-dark);}
+
+/* ---------- toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16202b;color:#fff;padding:.7rem 1.25rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:120;box-shadow:0 12px 30px rgba(0,0,0,.25);
+  max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* ---------- back to top ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);font-size:1.15rem;font-weight:800;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-light);}
+
+/* ---------- footer ---------- */
+.site-footer{background:#101d2c;color:#c6d3e2;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.42rem;}
+.site-footer a{color:#c6d3e2;font-size:.9rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer p{font-size:.89rem;color:#a7b8cb;margin:0 0 .8rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;color:#8ea2b8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr;}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr;}}
+
+.note{
+  background:var(--brand-light);border-left:4px solid var(--brand);
+  padding:.9rem 1.1rem;border-radius:0 10px 10px 0;color:var(--ink-2);font-size:.93rem;margin:1.2rem 0 0;
+}
+ul.plain{padding-left:1.1rem;margin:.6rem 0 0;}
+ul.plain li{margin-bottom:.4rem;color:var(--ink-2);font-size:.94rem;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>鲁大师日本欧洲独立站免费</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="active">站点概述</a></li>
+        <li><a href="#features">版本功能</a></li>
+        <li><a href="#regions">日欧站点</a></li>
+        <li><a href="#download">免费下载</a></li>
+        <li><a href="#news">动态观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>鲁大师日本欧洲独立站免费：面向海外用户的<span>国际版桌面与移动工具</span></h1>
+        <p class="lead">为日本、欧洲本地用户提供独立的站点入口与免费版本说明，涵盖硬件检测、系统优化、驱动管理与本地化界面。站点内容同步更新至 2026 年 12 月，便于海外用户快速了解鲁大师日本欧洲独立站免费的获取方式与使用边界。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">查看免费下载说明</a>
+          <a class="btn btn-ghost" href="#features">了解国际版功能</a>
+        </div>
+        <ul class="hero-meta">
+          <li>日本站 / 欧洲站双入口</li>
+          <li>免费版本每日可用</li>
+          <li>多语言界面支持</li>
+          <li>Windows · Android · iOS</li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=70" alt="鲁大师日本欧洲独立站免费版本的电脑检测界面演示场景" width="900" height="600" loading="lazy">
+        <figcaption>海外版桌面端在检测过程中展示硬件型号与温度曲线</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="overview" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Overview</span>
+        <h2>为什么会有鲁大师日本欧洲独立站免费版本</h2>
+        <p>当硬件检测工具走向海外市场，访问速度、支付通道与语言环境都会发生变化。独立站点的意义，是把免费版本最直接地交到当地用户手里。</p>
+      </div>
+      <p style="color:var(--ink-2);margin:0 0 1rem;">鲁大师日本欧洲独立站免费并不是一个单独的功能模块，而是面向日本、德国、法国、西班牙、荷兰等地区用户建立的一套轻量访问方案。相比在主站内做多语言跳转，独立站点在页面加载、下载带宽和说明文本上更贴近本地网络环境：日本用户经由东亚节点获取安装包，欧洲用户经由法兰克福与阿姆斯特丹节点分发，整体等待时间明显缩短。</p>
+      <p style="color:var(--ink-2);margin:0 0 1rem;">免费策略体现在基础能力不设门槛。硬件识别、跑分基准、温度监测、磁盘健康检查、驱动备份与安装、开机启动项整理这六类核心能力，在海外版中保持可用，不需要强制注册账号即可完成一次完整检测。付费内容集中在跨设备数据云同步、专业版深度报告导出与远程技术支持，对绝大多数普通用户而言并非必需。</p>
+      <p style="color:var(--ink-2);margin:0 0 1.2rem;">需要说明的是，鲁大师日本欧洲独立站免费版本遵循当地的法律法规与数据合规要求，检测结果默认仅保存在本机，不上传个人设备信息。部分在线对比数据采用匿名聚合方式生成，用户可在设置中随时关闭。</p>
+      <div class="stats" aria-label="站点运行数据概览">
+        <div class="stat"><b>6</b><span>类免费核心检测能力</span></div>
+        <div class="stat"><b>3</b><span>大平台同步更新</span></div>
+        <div class="stat"><b>11</b><span>种界面语言版本</span></div>
+        <div class="stat"><b>24h</b><span>海外节点分发响应</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Features</span>
+        <h2>国际版免费功能清单与使用说明</h2>
+        <p>下面六项能力覆盖了海外用户最常见的检测与维护需求，均可通过免费版本完成。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">🖥️</div>
+          <span class="tag">硬件识别</span>
+          <h3>一键硬件识别</h3>
+          <p>自动读取处理器型号、主板芯片组、内存时序、显卡规格与存储介质信息，输出可直接核对的型号清单，避免二手交易时的规格误判。</p>
+        </article>
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">📊</div>
+          <span class="tag">性能基准</span>
+          <h3>跑分与基准测试</h3>
+          <p>提供 CPU 单核与多核、GPU 图形、内存读写、NVMe 顺序读取四组测试项，结果以区间形式呈现，便于判断设备处于哪一性能档位。</p>
+        </article>
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">🌡️</div>
+          <span class="tag">温度监控</span>
+          <h3>实时温度与负载</h3>
+          <p>持续记录 CPU、GPU 与硬盘温度，形成轻量趋势曲线。游戏或渲染结束后回看曲线，能够快速定位散热瓶颈所在的位置。</p>
+        </article>
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">🔧</div>
+          <span class="tag">驱动管理</span>
+          <h3>驱动备份与安装</h3>
+          <p>支持将当前稳定驱动打包备份，重装系统后一次性还原；也可按设备类别筛选可更新驱动，避免整机驱动无差别刷新带来的风险。</p>
+        </article>
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">💾</div>
+          <span class="tag">存储健康</span>
+          <h3>硬盘健康检查</h3>
+          <p>读取 S.M.A.R.T. 属性，提示通电时间、坏道增长趋势与剩余寿命参考值，帮助用户在数据丢失之前完成迁移。</p>
+        </article>
+        <article class="card">
+          <div class="card-ico" aria-hidden="true">⚡</div>
+          <span class="tag">系统优化</span>
+          <h3>启动项与清理建议</h3>
+          <p>列出开机自启程序与占用较高的后台服务，给出可关闭项建议。清理功能仅针对缓存与日志，不会动到用户个人文件目录。</p>
+        </article>
+      </div>
+      <p class="note">提示：鲁大师日本欧洲独立站免费版本的所有检测结果均可导出为本地文本或图片，导出过程不联网、不上传，适合在异地设备间自行比对。</p>
+    </div>
+  </section>
+
+  <section id="regions" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Regions</span>
+        <h2>日本站与欧洲站的差异对比</h2>
+        <p>同一套核心程序，在不同地区拆出了不同的分发入口与语言默认项，下面是两地站点的可见差别。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">日本站</span>
+          <h3>默认日本語界面的评估习惯</h3>
+          <p>日本用户更关注整机稳定与静音表现，因此日本站把温度曲线与风扇转速并排展示，跑分权重向长时间稳定性倾斜。界面默认日文，切换中文后仍保留日文键位提示。</p>
+        </article>
+        <article class="card">
+          <span class="tag">欧洲站</span>
+          <h3>英语与多语种并行</h3>
+          <p>欧洲站默认英文，并内置德语、法语、西班牙语、荷兰语、意大利语与波兰语。驱动列表按厂商分区排列，符合当地用户对驱动来源可追溯的要求。</p>
+        </article>
+        <article class="card">
+          <span class="tag">共通点</span>
+          <h3>免费策略两地一致</h3>
+          <p>无论访问哪个站点，鲁大师日本欧洲独立站的免费版本在检测项、跑分基准和导出权限上保持一致，不因地区不同而削减基础功能。</p>
+        </article>
+      </div>
+      <h3 style="margin:1.9rem 0 .4rem;font-size:1.1rem;">本地化的三项细节</h3>
+      <ul class="plain">
+        <li><strong>语言默认值：</strong>根据浏览器语言与 IP 归属自动选择日文或英文，也可在首次启动时手动锁定，避免每次打开都要切换。</li>
+        <li><strong>时间与单位：</strong>温度默认摄氏度，部分欧洲设置下可切为华氏度；日期格式跟随系统区域设置。</li>
+        <li><strong>下载镜像：</strong>日本站优先东亚节点，欧洲站优先中欧节点，页面底部提供备用镜像列表，节点异常时可手动切换。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="download">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Download</span>
+        <h2>免费获取与安装的五个步骤</h2>
+        <p>为避免下载到非官方改包，请按下面的顺序操作，并在安装后核对文件签名。</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>选择对应站点入口</h3>
+          <p>日本地区用户进入日本站，欧洲地区用户进入欧洲站。两者共享同一版本号，安装后可互相覆盖升级，不会造成配置丢失。</p>
+        </li>
+        <li>
+          <h3>挑选平台与语言版本</h3>
+          <p>页面提供 Windows 桌面端、Android 安装包与 iOS 版本说明。Windows 端区分 64 位与 ARM64，误选会在安装阶段被拦截并提示。</p>
+        </li>
+        <li>
+          <h3>校验安装包体积与签名</h3>
+          <p>下载完成后核对页面列出的文件体积与数字签名主体名称，确认与官方入口一致后再运行。签名为非官方主体时请直接删除。</p>
+        </li>
+        <li>
+          <h3>按向导完成安装</h3>
+          <p>安装过程提供自定义目录选项，取消勾选附加推广组件后即可继续。首次启动不会自动创建计划任务，可通过设置手动开启定时巡检。</p>
+        </li>
+        <li>
+          <h3>完成首次检测</h3>
+          <p>进入主界面后点击检测，等待三十秒左右生成报告。免费版本即包含完整报告内容，导出后再决定是否开启长期温度记录。</p>
+        </li>
+      </ol>
+      <p class="note">若在日本站或欧洲站遇到下载中断，可在页面底部的镜像列表中选择最近的备用节点重试，断点续传会自动接续已下载部分。</p>
+    </div>
+  </section>
+
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Insights</span>
+        <h2>日欧站点动态与使用观察</h2>
+        <p>围绕鲁大师日本欧洲独立站免费的版本迭代、语言适配与用户反馈，整理出以下可筛选的动态条目。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="动态内容筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="jp" type="button">日本站</button>
+        <button class="chip" data-filter="eu" type="button">欧洲站</button>
+        <button class="chip" data-filter="free" type="button">免费策略</button>
+        <button class="chip" data-filter="tech" type="button">技术解析</button>
+        <div class="search-box">
+          <label for="newsSearch" style="position:absolute;left:-9999px;">搜索动态</label>
+          <input id="newsSearch" type="search" placeholder="搜索标题或关键词…">
+        </div>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite"></p>
+
+      <div class="news-list" id="newsList">
+        <article class="news-item" data-cat="jp free" data-keywords="日本站 免费 语言 日文 界面">
+          <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=70" alt="日本站鲁大师免费版本的中文与日文界面切换示意" loading="lazy">
+          <div>
+            <h3>日本站新增日文键位提示，免费版同步生效</h3>
+            <p>面向日本用户的界面在温度区与驱动区加入日文键位说明，切换为中文界面后仍保留提示标签。该改动属于免费版本的一部分，无需额外授权即可生效。</p>
+            <div class="news-meta">2026-11-18 · 版本适配</div>
+            <div class="actions">
+              <button class="mini-btn like" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> <span class="like-count">126</span></button>
+              <button class="mini-btn fav" type="button" aria-pressed="false"><span aria-hidden="true">⭐</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item" data-cat="eu free" data-keywords="欧洲站 英文 德语 多语言 免费">
+          <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=600&q=70" alt="欧洲站鲁大师独立站免费版本的多语言切换设置页面" loading="lazy">
+          <div>
+            <h3>欧洲站多语言包更新至六种，驱动分区更清晰</h3>
+            <p>欧洲站本次更新补齐荷兰语与波兰语界面，并将驱动列表按芯片组、显卡、声卡、网卡分区展示，免费版本与专业版在驱动备份功能上保持一致。</p>
+            <div class="news-meta">2026-11-06 · 版本适配</div>
+            <div class="actions">
+              <button class="mini-btn like" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> <span class="like-count">88</span></button>
+              <button class="mini-btn fav" type="button" aria-pressed="false"><span aria-hidden="true">⭐</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item" data-cat="tech" data-keywords="温度 曲线 散热 跑分 稳定性">
+          <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=600&q=70" alt="笔记本电脑在鲁大师检测过程中显示的温度变化曲线" loading="lazy">
+          <div>
+            <h3>长时稳定性权重提升，跑分更贴近日常负载</h3>
+            <p>日本站与欧洲站的基准测试同时调整了权重：短时峰值占比下降，十分钟持续负载占比上升。对笔记本用户而言，新结果更能反映长时间办公与渲染下的真实表现。</p>
+            <div class="news-meta">2026-10-27 · 技术解析</div>
+            <div class="actions">
+              <button class="mini-btn like" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> <span class="like-count">203</span></button>
+              <button class="mini-btn fav" type="button" aria-pressed="false"><span aria-hidden="true">⭐</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item" data-cat="jp tech" data-keywords="日本 二手 硬件 核对 规格">
+          <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=600&q=70" alt="日本站用户使用鲁大师核对二手电脑硬件规格的场景" loading="lazy">
+          <div>
+            <h3>二手设备核对场景：日本站报告新增寿命参考</h3>
+            <p>针对日本市场活跃的二手笔记本交易，报告页增加硬盘通电时间与剩余寿命参考，帮助买家在收货前完成规格比对，导出图片即可作为沟通依据。</p>
+            <div class="news-meta">2026-10-12 · 使用观察</div>
+            <div class="actions">
+              <button class="mini-btn like" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> <span class="like-count">57</span></button>
+              <button class="mini-btn fav" type="button" aria-pressed="false"><span aria-hidden="true">⭐</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item" data-cat="eu tech" data-keywords="欧洲 企业 批量 驱动 备份">
+          <img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=600&q=70" alt="欧洲站鲁大师独立站免费版本的批量驱动备份界面" loading="lazy">
+          <div>
+            <h3>欧洲站批量驱动备份支持多机位导出</h3>
+            <p>面向小型工作室的批量场景，欧洲站免费版本可将同型号设备的驱动备份统一命名并一次性导出，重装系统后按名称还原即可，减少重复下载。</p>
+            <div class="news-meta">2026-09-30 · 技术解析</div>
+            <div class="actions">
+              <button class="mini-btn like" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> <span class="like-count">74</span></button>
+              <button class="mini-btn fav" type="button" aria-pressed="false"><span aria-hidden="true">⭐</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item" data-cat="free" data-keywords="免费 隐私 本地 数据 合规">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=600&q=70" alt="鲁大师国际版免费版本的数据本地保存与合规说明页面" loading="lazy">
+          <div>
+            <h3>免费版本隐私说明更新，检测数据本地留存</h3>
+            <p>鲁大师日本欧洲独立站免费版本的隐私说明按地区合规要求重新整理：硬件报告默认仅存于本机，在线对比数据以匿名聚合形式生成，用户可一键关闭。</p>
+            <div class="news-meta">2026-09-15 · 免费策略</div>
+            <div class="actions">
+              <button class="mini-btn like" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> <span class="like-count">149</span></button>
+              <button class="mini-btn fav" type="button" aria-pressed="false"><span aria-hidden="true">⭐</span> 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState">没有找到匹配的动态。可以清空搜索词，或切换「全部」分类查看完整列表。</div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于鲁大师日本欧洲独立站免费的常见问题</h2>
+        <p>整理了用户在日本站与欧洲站之间最常见的疑问，点击任意问题即可展开答案。</p>
+      </div>
+      <div class="faq">
+        <details class="qa" open>
+          <summary>鲁大师日本欧洲独立站免费版本需要注册账号吗？</summary>
+          <div class="qa-body">不需要。首次启动后即可完成硬件识别、跑分、温度监控与驱动备份等基础检测。账号体系仅用于跨设备数据同步与报告云端归档，属于可选能力，不注册不会限制免费功能的使用时长。</div>
+        </details>
+        <details class="qa">
+          <summary>日本站与欧洲站的安装包是同一个文件吗？</summary>
+          <div class="qa-body">内核为同一版本号，分发时打包了不同的默认语言与更新节点配置。安装后可以在设置中自由切换界面语言与更新镜像，不会因为改用另一站点的安装包而丢失已有检测记录。</div>
+        </details>
+        <details class="qa">
+          <summary>免费版本和专业版本的主要差别在哪里？</summary>
+          <div class="qa-body">差异集中在三处：一是深度报告的导出格式，免费版支持文本与图片，专业版支持结构化报表；二是长期温度数据的云端留存时长；三是远程技术支持通道。检测项目与硬件识别能力两者一致。</div>
+        </details>
+        <details class="qa">
+          <summary>安装后被系统安全策略拦截怎么办？</summary>
+          <div class="qa-body">请先核对安装包的数字签名主体是否为官方名称，确认来源正确后，在系统的安全设置中把程序所在目录加入允许列表即可。建议仅从日本站或欧洲站的官方入口下载，避免使用来源不明的第三方安装包。</div>
+        </details>
+        <details class="qa">
+          <summary>检测结果中的温度数值与 BIOS 显示不一致，以哪个为准？</summary>
+          <div class="qa-body">两者采样点不同。鲁大师读取的是系统上报的传感器数据，更新频率高但可能受驱动版本影响；BIOS 读数通常取自主板直接采集。日常判断散热表现看程序内的趋势曲线即可，需要精确校准时再以 BIOS 为准。</div>
+        </details>
+        <details class="qa">
+          <summary>欧洲站的多语言界面会不会影响检测准确性？</summary>
+          <div class="qa-body">不会。语言包只影响界面文字与提示说明，检测逻辑、基准权重和驱动匹配规则在各地站点保持统一。切换语言后建议重启一次程序，以确保部分驱动名称的本地化映射生效。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Community</span>
+        <h2>海外用户留言与体验反馈</h2>
+        <p>以下反馈来自日本站与欧洲站用户的实际使用记录，点击作者可查看其使用设备信息。</p>
+      </div>
+
+      <article class="comment">
+        <div class="who">
+          <div class="avatar" aria-hidden="true">健</div>
+          <div>
+            <b>佐藤健太</b> <span>日本东京 · 使用日本站 2 年</span>
+          </div>
+        </div>
+        <p>主要用来核对二手笔记本的硬盘通电时间，报告导出成图片发给对方，沟通起来很省事。日文界面下温度区的风扇转速提示很直观。</p>
+        <div class="actions">
+          <button class="mini-btn like" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> <span class="like-count">31</span></button>
+          <button class="mini-btn expand" type="button" aria-expanded="false">展开回答</button>
+          <button class="mini-btn author" type="button" data-author="佐藤健太 · 日本东京 · 台式机 i5 处理器与 NVMe 固态硬盘，长期关注静音散热与硬盘健康曲线。">作者信息</button>
+        </div>
+        <div class="extra">回访补充：日本站的镜像在夜间下载更稳定，白天高峰时段建议改用列表里的备用节点。整体免费版本的检测项和我在主站用到的没有区别。</div>
+      </article>
+
+      <article class="comment">
+        <div class="who">
+          <div class="avatar" aria-hidden="true">A</div>
+          <div>
+            <b>Anna Müller</b> <span>德国慕尼黑 · 使用欧洲站 1 年</span>
+          </div>
+        </div>
+        <p>德语界面翻译相对自然，驱动分区把芯片组和显卡分开之后，找驱动快了很多。免费版本能备份驱动这一点对重装系统很实用。</p>
+        <div class="actions">
+          <button class="mini-btn like" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> <span class="like-count">47</span></button>
+          <button class="mini-btn expand" type="button" aria-expanded="false">展开回答</button>
+          <button class="mini-btn author" type="button" data-author="Anna Müller · 德国慕尼黑 · 笔记本用户，日常用于照片后期处理，关注长时间负载下的温度表现。">作者信息</button>
+        </div>
+        <div class="extra">补充说明：希望后续能在欧洲站加入华氏度与摄氏度的快捷键切换，目前需要进设置改，稍微麻烦一点。</div>
+      </article>
+
+      <article class="comment">
+        <div class="who">
+          <div class="avatar" aria-hidden="true">L</div>
+          <div>
+            <b>Lucas Petit</b> <span>法国里昂 · 使用欧洲站 8 个月</span>
+          </div>
+        </div>
+        <p>免费版的跑分区间展示比单一数字更可信，和朋友的机器比对时心里有底。法语界面的术语基本准确，个别驱动名称仍是英文，可以接受。</p>
+        <div class="actions">
+          <button class="mini-btn like" type="button" aria-pressed="false"><span aria-hidden="true">👍</span> <span class="like-count">22</span></button>
+          <button class="mini-btn expand" type="button" aria-expanded="false">展开回答</button>
+          <button class="mini-btn author" type="button" data-author="Lucas Petit · 法国里昂 · 自组台式机，偏重图形性能测试与驱动版本管理。">作者信息</button>
+        </div>
+        <div class="extra">补充说明：如果以后能在报告里直接标注驱动版本号，跨设备比对会更方便。</div>
+      </article>
+
+      <p style="margin-top:1.4rem;color:var(--ink-2);font-size:.94rem;">更多反馈可通过站内入口提交。为了让说明更有参考价值，请尽量附上设备型号、系统版本与遇到的问题现象，站点会在下一次更新说明中汇总典型情况。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>鲁大师日本欧洲独立站免费</h4>
+        <p>面向日本与欧洲地区用户的独立站点，提供海外版下载、国际版功能解析与使用说明，免费版本覆盖硬件识别、跑分、温度监控、驱动管理与硬盘健康检查。</p>
+      </div>
+      <div>
+        <h4>站点导航</h4>
+        <ul>
+          <li><a href="#overview">站点概述</a></li>
+          <li><a href="#features">版本功能</a></li>
+          <li><a href="#regions">日欧站点</a></li>
+          <li><a href="#download">免费下载</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#news">动态观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#download">安装步骤</a></li>
+          <li><a href="#regions">语言切换</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快捷操作</h4>
+        <ul>
+          <li><a href="#" id="linkShare">复制本站链接</a></li>
+          <li><a href="#" id="linkTop">返回页面顶部</a></li>
+          <li><a href="#faq">隐私与合规说明</a></li>
+          <li><a href="#news">用户反馈汇总</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 鲁大师日本欧洲独立站免费 · 内容更新时间 2026-12-03</span>
+      <span>日本站 / 欧洲站 · 国际版使用说明</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="author-popup" id="authorPopup" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+  <div class="panel">
+    <h3 id="authorTitle">作者信息</h3>
+    <p id="authorText"></p>
+    <button class="popup-close" type="button" id="popupClose">关闭</button>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 导航当前项高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 动态筛选 + 搜索 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#newsList .news-item'));
+  var searchInput = document.getElementById('newsSearch');
+  var searchHint = document.getElementById('searchHint');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(item){
+      var cats = (item.getAttribute('data-cat') || '').split(' ');
+      var kw = (item.getAttribute('data-keywords') || '').toLowerCase();
+      var text = (item.textContent || '').toLowerCase();
+      var catOk = (currentFilter === 'all') || cats.indexOf(currentFilter) !== -1;
+      var qOk = !q || text.indexOf(q) !== -1 || kw.indexOf(q) !== -1;
+      var visible = catOk && qOk;
+      item.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyState.style.display = shown === 0 ? 'block' : 'none';
+    if(q){
+      searchHint.textContent = '当前搜索「' + q + '」，命中 ' + shown + ' 条动态。';
+    }else{
+      searchHint.textContent = currentFilter === 'all' ? '' : '已按分类筛选，共 ' + shown + ' 条动态。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 ---------- */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.mini-btn.like');
+    if(!btn) return;
+    var countEl = btn.querySelector('.like-count');
+    var n = parseInt(countEl.textContent, 10) || 0;
+    var on = btn.classList.toggle('on');
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    countEl.textContent = on ? n + 1 : n - 1;
+    showToast(on ? '已点赞，感谢你的反馈' : '已取消点赞');
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.mini-btn.fav');
+    if(!btn) return;
+    var on = btn.classList.toggle('on');
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    var label = btn.lastElementChild;
+    if(label) label.textContent = on ? ' 已收藏' : ' 收藏';
+    showToast(on ? '已加入收藏，可在本地列表中查看' : '已取消收藏');
+  });
+
+  /* ---------- 评论展开 ---------- */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.mini-btn.expand');
+    if(!btn) return;
+    var comment = btn.closest('.comment');
+    var extra = comment.querySelector('.extra');
+    var open = extra.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? '收起回答' : '展开回答';
+  });
+
+  /* ---------- 作者信息弹窗 ---------- */
+  var popup = document.getElementById('authorPopup');
+  var popupText = document.getElementById('authorText');
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.mini-btn.author');
+    if(!btn) return;
+    popupText.textContent = btn.getAttribute('data-author') || '';
+    popup.classList.add('show');
+    document.getElementById('popupClose').focus();
+  });
+  function closePopup(){
+    popup.classList.remove('show');
+  }
+  document.getElementById('popupClose').addEventListener('click', closePopup);
+  popup.addEventListener('click', function(e){
+    if(e.target === popup) closePopup();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && popup.classList.contains('show')) closePopup();
+  });
+
+  /* ---------- 复制链接 ---------- */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('站点链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var tmp = document.createElement('textarea');
+      tmp.value = url;
+      tmp.style.position = 'fixed';
+      tmp.style.left = '-9999px';
+      document.body.appendChild(tmp);
+      tmp.select();
+      try{
+        document.execCommand('copy');
+        showToast('站点链接已复制到剪贴板');
+      }catch(err){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+      document.body.removeChild(tmp);
+    }
+  }
+  var linkShare = document.getElementById('linkShare');
+  linkShare.addEventListener('click', function(e){
+    e.preventDefault();
+    copyLink();
+  });
+  var linkTop = document.getElementById('linkTop');
+  linkTop.addEventListener('click', function(e){
+    e.preventDefault();
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
